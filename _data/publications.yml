@@ -16,14 +16,16 @@
     - label: "workshop paper"
       url: https://blackboxnlp.github.io/2026/accepted_papers/
 
-- title: "Measurement-Induced Role Differentiation in Agent Populations"
+- title: "Measurement-Induced Transitions in Adaptive Populations: The Emergence of Roles"
   author: "Puelma Touzel M."
-  journal: "arXiv preprint"
+  journal: "Preprint"
   year: 2026
   image: img/papers/role_diff_fig2a.png
   links:
     - label: preprint
-      url: https://arxiv.org/abs/2609.05442
+      url: pdf/role_theory.pdf
+    - label: bibtex
+      url: pdf/role_theory.bib
     - label: code
       url: https://github.com/mptouzel/role_diff
 
