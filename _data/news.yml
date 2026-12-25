@@ -1,3 +1,12 @@
+- date: 2026-12-01
+  text: 'We will run the 3rd edition of our <a href="https://sites.google.com/view/social-sims-with-llms/social-sim27">Workshop on Social Simulation with LLMs: From Proxies to Populations</a> at AAAI 2027 in Montréal on February 22, 2027. See you there!'
+
+- date: 2026-12-01
+  text: 'Three AAAI 2027 workshop papers accepted: "What Do Multi-Agent Collusion Probes Actually Detect?" (led by Shirley) and "A Framework for Context Enrichment and Selective Robustness in LLM Social Agents" (led by Mattia) at the <a href="https://pragyaai.github.io/anthrologos/">ANTHROLOGOS workshop</a>, and "Forecasting the Onset of Roles in Monitored LLM Agent Populations" at the <a href="https://multiagents.org/2027/#papers">Workshop on Multi-Agent Collaboration</a>.'
+
+- date: 2026-12-01
+  text: 'Our open-source LLM social simulator <a href="https://github.com/sandbox-social/silisocs/">SiliSocS</a> accepted to the AAAI 2027 demo track. Congrats Sneheel and team!'
+
 - date: 2026-10-01
   text: 'Gave a talk on multi-agent theory to <a href="https://ganguli-gang.stanford.edu/">Surya Ganguli''s group</a> at Stanford.'
 

@@ -1,6 +1,32 @@
+- title: "What Do Multi-Agent Collusion Probes Actually Detect?"
+  author: "Zhao X, Sarangi S, Yang Z, Rabbany R, Puelma Touzel M."
+  journal: "ANTHROLOGOS Workshop @ AAAI 2027"
+  year: 2027
+  links:
+    - label: workshop
+      url: https://pragyaai.github.io/anthrologos/
+
+- title: "Forecasting the Onset of Roles in Monitored LLM Agent Populations: Avalanches from Logs, Jumps from Agent Probes"
+  author: "Puelma Touzel M."
+  journal: "Workshop on Multi-Agent Collaboration (WMAC) @ AAAI 2027"
+  year: 2027
+  links:
+    - label: workshop
+      url: https://multiagents.org/2027/#papers
+
+- title: "SiliSocS: A Composable Workbench for Reproducible LLM Social Simulation"
+  author: "Sarangi S, Puelma Touzel M, Bück-Kaeffer A, Greiche M, Yang Z, Godbout JF, Rabbany R"
+  journal: "AAAI 2027 (demo track)"
+  year: 2027
+  links:
+    - label: paper
+      url: https://openreview.net/forum?id=mOPIkf2AAj
+    - label: code
+      url: https://github.com/sandbox-social/silisocs/
+
 - title: "A Framework for Context Enrichment and Selective Robustness in LLM Social Agents"
   author: "Greiche M, Rabbany R, Puelma Touzel M."
-  journal: "SocialAgent Workshop @ NeurIPS 2026"
+  journal: "SocialAgent Workshop @ NeurIPS 2026; also ANTHROLOGOS Workshop @ AAAI 2027"
   year: 2026
   image: img/papers/context_enrichment.svg
   links:
